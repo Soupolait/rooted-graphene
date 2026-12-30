@@ -3,9 +3,9 @@ rooted-graphene
 
 GrapheneOS over the air updates (OTAs) patched with Magisk allowing for AVB and locked bootloader *and* root access.
 
-Can be upgraded over the air using [Custota](https://github.com/chenxiaolong/Custota) and its own OTA server.  
+Can be upgraded over the air using [Custota](https://github.com/chenxiaolong/Custota) and our OTA server. 
 
-Allows for switching between magisk and rootless via OTA upgrades.
+Allows for [switching between upstream Magisk, Pixincreate's Magisk, and rootless](#Switching-between-root-and-rootless) via OTA upgrades.
 
 >[!WARNING]
 > OS and root work in general. However, with upstream Magisk, Zygisk does not (and [likely never will](https://github.com/topjohnwu/Magisk/pull/7606))
