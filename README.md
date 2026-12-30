@@ -9,7 +9,7 @@ Allows for [switching between upstream Magisk, Pixincreate's Magisk, and rootles
 
 >[!WARNING]
 > OS and root work in general. However, with upstream Magisk, Zygisk does not (and [likely never will](https://github.com/topjohnwu/Magisk/pull/7606))
-> work, leading to Magisk being easily discovered by other apps and lots of banking apps not working.
+> work, leading to Magisk being easily discovered by other apps and lots of banking apps not working. NeoZygisk does, however, currently work on upstream Magisk, although it may break upon updates.
 > 
 > As an alternative we offer [pixincreate's magisk](https://github.com/pixincreate/Magisk) that contains patches to make zygisk work. Before using it please note that this way you add another party to your supply chain that basically gains root acces to your device.
 >
