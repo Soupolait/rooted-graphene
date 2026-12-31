@@ -19,7 +19,7 @@ Allows for [switching between upstream Magisk, Pixincreate's Magisk, and rootles
 * [Supported devices](#Supported-devices)
 * [Installation](#Initial-installation-of-the-OS)
 	* [Install GrapheneOS](#Install-GrapheneOS)
-	* [Patch the Graphene release](#Patch-****GrapheneOS-with-OTAs-from-this-image)
+	* [Patch the Graphene release](#Patch-GrapheneOS-with-OTAs-from-this-image)
 * [Post-installation](#Post-installation)
 	* [Set up OTA updates](#Set-up-OTA-updates)
  	* [Switching between root and rootless](#Switching-between-root-and-rootless)  
