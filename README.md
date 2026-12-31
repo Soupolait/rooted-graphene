@@ -179,6 +179,7 @@ Once GrapheneOS is installed.
 >[!CAUTION]
 >Remember: **Do not disable `OEM unlocking`!** (to avoid [hard-bricking](https://github.com/chenxiaolong/avbroot/blob/v3.12.0/README.md#warnings-and-caveats))
 >That is, in Graphene's startup wizard, leave this box unticked 👇️
+>
 ><img src="https://github.com/schnatterer/rooted-graphene/assets/1824962/6ef90b46-2070-4d08-80d4-5f4a0e749cbe" width="216" height="480" alt="Screenshot of GrapheneOS recommending to lock">  
 
 >[!NOTE]
