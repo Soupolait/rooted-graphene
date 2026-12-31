@@ -167,9 +167,10 @@ Once GrapheneOS is installed.
 
 * Lock the bootloader using the following command.
 >[!NOTE]
->In a « better safe than sorry » attitude, I woudld advise to boot at this step and ensure the all boots well, before locking the bootloader. Once in the GrapheneOS setup page, you can turn off the phone again.
+>In a « better safe than sorry » attitude, I woudl advise to boot at this step and ensure the all boots well, before locking the bootloader. Once in the GrapheneOS setup page, you can turn off the phone again.
 >
 >If, however, the boot fails, refer to the [troubleshoot](#Troubleshoot) section and / or reach out for help.
+
   This will trigger a data wipe again.
     ```bash
     fastboot flashing lock
